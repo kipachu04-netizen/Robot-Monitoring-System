@@ -3,68 +3,67 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NETRA Robot Monitoring System</title>
+    <title>NETRA ROBOT Monitering System</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="topbar">
+    <header  class="topbar">
         <div class="brand">
-           <div class="brand-logo">N</div>
-           <div>
-              <h1>NETRA</h1>
-               <p>ROBOT MISSION CONTROL</p>
-           </div> 
+            <div class="brand-logo">N</div>
+            <div>
+                <h1> NETRA</h1>
+                <p> ROBOT MISSION CONTROL</p>
+            </div>
+            <nav>
+                <a href="DashBoard"> DashBoard</a>
+                <a href="Fleet">Fleet</a>
+                <a href="Telemetry">Telemetry</a>
+                <a href="Alerts">Alerts</a>
         </div>
-        <nav>
-            <a href="dashboard">Dashbord</a>
-            <a href="fleet">Fleet</a>
-            <a href="telemetry">Telemetry</a>
-            <a href="alerts">Alerts</a>
-        </nav>
         <div class="header-right">
             <span class="online-dot"></span>
-            <span>SYSTEM ONLINE</span>
-            <strong id="clock">--:--:--</strong>
+            <span> SYSTEM ONLINE</span>
+             <storng id="Clock">--:--:--</storng>
         </div>
-        <button id="dispatch-open" type="button">+ Dispatch Misson</button>
+         <button id="dispatch-open" type="button">+Dispatch Mission</button>
     </header>
     <main class="page">
         <section class="kpi-grid">
             <article class="kpi-card">
-                <span>ROVERS ONLINE</span>
-                <h2 id="online-count">6/6</h2>
-                <p>Active rover units</p>
+                <span> ROVERS ONLINE</span>
+                <h2 id="online-counts">6/6</h2>
+                <p>Active Your Units</p>
             </article>
-            <article class="kpi-card">
+            <articles class="kpi-card">
                 <span>AVERAGE BATTERY</span>
-                <h2 id="Average-battery">74%</h2>
-                <p>Fleet battery level</p>
-            </article>
-             <article class="kpi-card">
+                <h2 id="average battery"> 74%</h2>
+                <p> Fleet battery level</p>
+            </articles>
+            <article class="kpi-card">
                 <span>OPEN ALERTS</span>
                 <h2 id="open-alerts">1</h2>
                 <p>Requires Attention</p>
             </article>
             <article class="kpi-card">
-                <span>DISTANCE TODAY</span>
-                <h2 id="distance">13.6km</h2>
-                <p>Total simulated distance</p>
+                <span> DISTANCE TODAY</span>
+                <h2 id="distance">13.5km</h2>
+                <p>Total Sumilated Distance</p>
             </article>
         </section>
         <section id="dashboard" class="section-heading">
             <div>
-                <h2>Fleet Overview</h2>
-                <p>Monitoring all campus rover activities</p>
+                  <h2> Fleet Overview</h2>
+                  <p> Moniter all Campus Rover Activities</p>
             </div>
-            <span class="live-tag">⚪ LIVE MONITORING</span>
+            <span class="live-tag">● LIVE MONITERING</span>
         </section>
-        <section class="panel" id="fleet">
+        <section class="panel" id="fleet"> 
             <div class="panel-title">
                 <div>
                     <h2>Fleet Management</h2>
-                    <p>Campus rover information</p>
+                    <p> Campus Rover Information</p>
                 </div>
-                <input type="search" id="rover-search"  placeholder="search">
+                <input type="search" id="Rover-search" placeholder="Search Rover ID">
             </div>
             <div class="table-container">
                 <table>
@@ -75,7 +74,7 @@
                             <th>Status</th>
                             <th>Battery</th>
                             <th>Temperature</th>
-                            <th>Soner Distance</th>
+                            <th>Sonar Distance</th>
                             <th>Speed</th>
                         </tr>
                         <tbody id="fleet-body"></tbody>
@@ -83,9 +82,10 @@
                 </table>
             </div>
             <p class="table-nore">
-                Select a rover row to view its sensor readings and telementry history
+                select a Rover Row to view its sensor readings and telemetry history 
             </p>
         </section>
     </main>
+    <script src="script.js"></script>
 </body>
 </html>
